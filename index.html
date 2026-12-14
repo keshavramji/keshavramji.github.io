@@ -468,6 +468,43 @@
     }
 
     /* Tagline Box */
+    /* All Purpose link in bio */
+    a.ap-link { color: #05432b; }
+    @media (prefers-color-scheme: dark) {
+      a.ap-link { color: #3ddc97; }
+    }
+
+    /* Hiring Callout (All Purpose brand colors) */
+    .hiring-box {
+      margin: 1.25rem 0 1.25rem 0;
+      padding: 1.1rem 1.4rem;
+      background: #ededea;
+      color: #103228;
+      border-left: 3px solid #05432b;
+      border-radius: 8px;
+      line-height: 1.65;
+    }
+
+    .hiring-box h3 {
+      margin: 0 0 0.5rem 0;
+      font-size: 1.1rem;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #05432b;
+    }
+
+    .hiring-box p {
+      margin: 0 0 0.6rem 0;
+      color: #103228;
+    }
+
+    .hiring-box a {
+      color: #05432b;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
     .tagline-box {
       background: var(--highlight);
       border-left: 4px solid var(--link);
@@ -571,29 +608,26 @@
         <h1>Keshav Ramji</h1>
 
         <p class="lead">
-          I work on <strong>reinforcement learning for reasoning, alignment, and continual adaptation of language agents</strong> at IBM Research AI. My research broadly lies at the intersection of natural language processing and statistical machine learning. I aim to build a deeper empirical and mathematical understanding of language model behavior to inform the development of superintelligent AI agents. Some areas I'm excited about are:
+          I am a co-founder of <strong><a href="https://allpurpose.com" target="_blank" class="ap-link">All Purpose</a></strong>. We’re building <strong>safe, capable, and efficient collective intelligence</strong> — self-evolving multi-agent systems at scale to empower institutions and the people within them.
+        </p>
+
+        <aside class="hiring-box" id="hiring">
+          <h3>We're hiring at All Purpose!</h3>
+          <p>We are hiring researchers and forward-deployed engineers (full-time), as well as student researchers (flexible) to work on safe collective intelligence.</p>
+          <a href="https://allpurpose.com/careers" target="_blank">Explore our open roles and apply</a>!
+        </aside>
+
+        <p>
+          My research focuses on algorithms for efficient reasoning, test-time adaptation, and continual improvement of AI agents in deployment. I am especially excited about open-ended discovery, as well as the role of effective multi-agent and human-AI collaboration in unlocking breakthroughs in science and enterprise decision-making.
         </p>
 
         <p>
-         (1) Building <strong>continually and autonomously self-improving AI systems</strong> that can reason about complex tasks and aid in discovery.
+          Previously, I was a research scientist in the AI Foundations group at IBM Research AI, where I worked on reinforcement learning and adaptation for agentic systems, including self-improvement algorithms, test-time training, and latent reasoning.
         </p>
 
         <p>
-          (2) Facilitating <strong>efficient adaptation</strong> to new skills and behaviors through test-time training.
+          I graduated from the University of Pennsylvania, completing three degrees simultaneously, in Computer Science (M.S.E/B.S.E) from the School of Engineering, along with Statistics and Finance (B.S. in Economics) from the Wharton School. I have been fortunate to be advised by Prof. Weijie Su, Prof. Surbhi Goel, and Prof. Aaron Roth across various facets of language modeling research. I founded and served as president of <a href="https://mlrpenn.vercel.app/" target="_blank">MLR@Penn</a>, the first student-led AI research organization and community at Penn.
         </p>
-
-        <p>
-          (3) Studying <strong>new reasoning pathways</strong> that enable long-horizon thinking while improving efficiency and expressivity.
-        </p>
-
-        <p>
-          (4) Ensuring <strong>reliability</strong> and <strong>robustness</strong> in real-world deployment to better inform decision-making and enable human-AI collaboration.
-        </p>
-
-        <p>
-          I'm always happy to chat about research or potential collaborations. I especially enjoy mentoring students interested in getting involved in the field. 
-          Feel free to reach out through any of the channels below.
-      </p>
 
         <div class="contact">
           <span>Email: <a href="mailto:keshavsramji@gmail.com">keshavsramji@gmail.com</a></span>
@@ -611,8 +645,7 @@
     <!-- TAB NAVIGATION -->
     <nav class="tab-navigation">
       <div class="tabs">
-        <button class="tab active" onclick="openTab(event, 'about')">About</button>
-        <button class="tab" onclick="openTab(event, 'publications')">Publications</button>
+        <button class="tab active" onclick="openTab(event, 'publications')">Publications</button>
         <button class="tab" onclick="openTab(event, 'experience')">Experience</button>
         <button class="tab" onclick="openTab(event, 'teaching')">Academics</button>
         <button class="tab" onclick="openTab(event, 'mentoring')">Mentoring & Leadership</button>
@@ -623,24 +656,8 @@
     <!-- TAB CONTENT -->
     <div class="tab-content-container">
 
-      <!-- ABOUT TAB -->
-      <div id="about" class="tab-content active">
-        <h2>About</h2>
-      <p>
-        I'm currently a <strong>researcher in the AI Foundations group at IBM Research AI</strong>,
-        where I work on reinforcement learning and adaptation for agentic systems, including self-improvement algorithms, test-time training, and latent reasoning approaches.
-      </p>
-      <p>
-        Previously, I graduated from the University of Pennsylvania, completing three degrees simultaneously, in Computer Science (M.S.E/B.S.E) from the School of Engineering, along with Statistics and Finance (B.S. in Economics) from the Wharton School. I have been fortunate to be advised by Prof. Weijie Su, Prof. Surbhi Goel, and Prof. Aaron Roth across various facets of language modeling research. I founded and served as president of <a href="https://mlrpenn.vercel.app/">MLR@Penn</a>, the first student-led AI research organization and community at Penn.
-
-      </p>
-      <div class="tagline-box">
-        My long-term goal is to build superintelligent agents that continually self-evolve their capabilities in real-time deployment while retaining reliability and trustworthiness. Such agents would learn and adapt to relevant skills on-the-fly, autonomously seek out new knowledge, and collaborate effectively with humans. My work seeks to develop the algorithmic foundations for such systems, balancing empirical rigor and theoretical understanding.
-      </div>
-      </div>
-
       <!-- PUBLICATIONS TAB -->
-      <div id="publications" class="tab-content">
+      <div id="publications" class="tab-content active">
         <h2>Publications & Preprints</h2>
 
       <div class="pub-item">
@@ -881,10 +898,18 @@
         <h2>Experience</h2>
 
       <div class="experience-item">
-        <h3>Research Scientist, IBM Research AI</h3>
-        <span class="meta">August 2024 — Present</span>
+        <h3>Co-Founder, All Purpose</h3>
+        <span class="meta">November 2026 — Present</span>
         <p>
-          Working on LLM reasoning, alignment, and inference scaling in the Generative Model Alignment team, including:
+          Building safe collective intelligence, optimizing multi-agent configurations at the Pareto frontier of performance, efficiency, and safety while preserving human agency.
+        </p>
+      </div>
+
+      <div class="experience-item">
+        <h3>Research Scientist, IBM Research AI</h3>
+        <span class="meta">August 2024 — November 2026</span>
+        <p>
+          Worked on LLM reasoning, alignment, and inference scaling in the AI Foundations group, including:
         </p>
         <ul>
           <li>Test-time training strategies for learning in open-ended environments toward continual adaptation.</li>
